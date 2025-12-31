@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+    <h2 class="logo">Vidhi</h2>
+    <button id="theme-toggle">🌙</button>
+</nav>
+
+<!-- HERO -->
+<section class="card">
+    <img src="profile.jpg" alt="Profile">
+    <h1>Hello, I am Vidhi and this is our group portfolio</h1>
+    <p>Web Development Students</p>
+</section>
+
+<section class="card hero">
+    <div class="hero-content">
+        <img src= alt="Profile" class="profile-img">+
+        <div class="hero-text">
+            <h1>Hello Everyone</h1>
+            <p>Web Development Students & Passionate Learner</p>
+            <p class="fun-fact">💡 Fun Fact: We love creating colorful and interactive web designs!</p>
+        </div>
+    </div>
+
+    <!-- Local GIF -->
+    <img src="coding.gif" alt="Coding GIF" class="hero-gif">
+</section>
+
+
+<!-- ABOUT -->
+<section class="card">
+    <h2>About Me</h2>
+    <p>we are a passionate team of web development students committed to creating modern and user friendly websites. 
+        our goal is to learn ,collaborate, and build projects that showcase our skills in HTML,CSS,and Javascript,
+         while delevering engaging experiences to users.</p>
+</section>
+
+<!-- PROJECT -->
+<section class="card">
+    <h2>Project</h2>
+    <p>Online Portfolio Website ,
+        online calculator desing</p>
+</section>
+
+<!-- CONTACT -->
+<section class="card">
+  <h2>Contact Me</h2>
+  <p>Email: <span id="email">vidhi@example.com</span> 
+     <button class="copy-btn" onclick="copyText('email')">Copy</button></p>
+  <p>Phone: <span id="phone">+91 9876543210</span> 
+     <button class="copy-btn" onclick="copyText('phone')">Copy</button></p>
+</section>
+
+<section class="card" id="contact">
+    <h2>Contact Me</h2>
+    <form>
+        <input type="text" placeholder="GROUP PORTFOLIO" required>
+        <input type="email" placeholder="webgrouportfolio44@gmail.com" required>
+        <textarea placeholder="Your Message" rows="4" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+:root {
+    --bg: #ffffff;
+    --text: #111111;
+    --nav: #f0f0f0;
+    --card-bg: #f7f7f7;
+    --border: #d6b4ff;
+}
+
+[data-theme="dark"] {
+    --bg: #111111;
+    --text: #ffffff;
+    --nav: #1c1c1c;
+    --card-bg: #1f1f1f;
+    --border: #b388ff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 25px;
+    background: var(--nav);
+}
+
+#theme-toggle {
+    cursor: pointer;
+    font-size: 18px;
+    background: none;
+    border: none;
+}
+
+.card {
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 20px;
+    background: var(--card-bg);
+    border: 2px solid var(--border);
+    border-radius: 15px;
+    text-align: center;
+}
+
+.card img {
+    width: 300px;
+    border-radius: 50%;
+    border: 3px solid var(--border);
+    margin-bottom: 10px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #9b59b6;
+    color: #fff;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #8e44ad;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; /* mobile friendly */
+}
+
+.hero-gif {
+    width: 200px; /* adjust as needed */
+    display: block;
+    margin: 20px auto 0 auto;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
